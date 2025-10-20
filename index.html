@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blox Fruits Stock Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍊 Blox Fruits Stock</h1>
+            <p>Отслеживание стока фруктов в реальном времени</p>
+            <div class="last-update">
+                Последнее обновление: <span id="updateTime">--:--:--</span>
+            </div>
+        </header>
+
+        <div class="controls">
+            <button id="refreshBtn">🔄 Обновить</button>
+            <button id="autoRefresh">⏰ Авто-обновление (30 сек)</button>
+            <button id="notifyBtn">🔔 Уведомления</button>
+        </div>
+
+        <div class="filters">
+            <input type="text" id="searchInput" placeholder="Поиск фрукта...">
+            <select id="rarityFilter">
+                <option value="all">Все редкости</option>
+                <option value="common">Обычные</option>
+                <option value="uncommon">Необычные</option>
+                <option value="rare">Редкие</option>
+                <option value="legendary">Легендарные</option>
+                <option value="mythical">Мифические</option>
+            </select>
+        </div>
+
+        <div class="fruits-grid" id="fruitsContainer">
+            <!-- Фрукты будут загружены через JavaScript -->
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Загрузка данных о фруктах...</p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
